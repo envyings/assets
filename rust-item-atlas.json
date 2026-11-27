@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "file": "rust-item-atlas.b64",
+  "encoding": "base64",
+  "decodedFormat": "rgba-rle-v1",
+  "base64Bytes": 12997376,
+  "base64Sha256": "ddf81b20daf82f20cd23564f1b407a8fb9fd850b9a94f1e539f96d6ebea61ac5",
+  "packedBytes": 9748032,
+  "packedSha256": "730f374a3cb312ac63f5eb58d38035659c50c239bd9e186f209ceb7a0b691338",
+  "rgbaBytes": 21495808,
+  "rgbaSha256": "dae67e7970880f0c8e72fa86e95bc69d2227204f92ff76d49487888ff570afca",
+  "width": 2048,
+  "height": 2624,
+  "channels": 4,
+  "tileWidth": 64,
+  "tileHeight": 64,
+  "columns": 32,
+  "rows": 41,
+  "items": 1307,
+  "indexFile": "rust-item-atlas-index.json"
+}
